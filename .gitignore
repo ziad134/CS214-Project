@@ -1,0 +1,7 @@
+# compiled files
+*.exe
+*.o
+a.out
+
+# files created when the program runs
+sales.txt
